@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chaitanya Yadav | UI/UX Designer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Yadav</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#work">Work</a>
+            <a href="#skills">Skills</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#cv" class="btn-solid">Download CV</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero parallax-bg">
+        <div class="hero-content fade-in">
+            <h1>UI/UX DESIGNER</h1>
+            <h2 class="accent-text">Chaitanya Yadav</h2>
+            <p>Minimal, Powerful and disciplined design inspired by Samurai philosophy</p>
+            <div class="hero-buttons">
+                <a href="#work" class="btn-solid">View My Work</a>
+                <a href="#contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="main-content" class="container">
+        <div class="left-column">
+            <h3 class="section-title fade-in">PROJECTS</h3>
+            <div class="grid-2x2">
+                <div class="card empty-card fade-in"></div>
+                <div class="card empty-card fade-in"></div>
+                <div class="card empty-card fade-in"></div>
+                <div class="card empty-card fade-in"></div>
+            </div>
+
+            <h3 class="section-title fade-in" style="margin-top: 3rem;">UX CASE STUDY</h3>
+            <div class="grid-2x2">
+                <div class="card empty-card fade-in"></div>
+                <div class="card empty-card fade-in"></div>
+                <div class="card empty-card fade-in"></div>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <h3 class="section-title fade-in">ABOUT ME</h3>
+            <div class="card about-card fade-in">
+                <img src="Assets/profliephoto.png" alt="Chaitanya Yadav" class="profile-pic">
+                <p>I design with precision, clarity and Discipline</p>
+            </div>
+
+            <h3 class="section-title fade-in" style="margin-top: 3rem;">SKILLS</h3>
+            <div class="skills-container fade-in">
+                <div class="skill-icon">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma">
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section parallax-bg">
+        <div class="contact-card fade-in">
+            <h3>CONTACT</h3>
+            <form id="contactForm">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn-solid submit-btn">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Chaitanya Yadav Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
